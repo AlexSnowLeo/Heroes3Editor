@@ -11,7 +11,7 @@ a little easier.
 ## Usage and Features
 
 Download the latest binary release zip file (e.g. *Heroes3Editor-v1.0.zip*) from the
-[Releases section](https://github.com/cysun/Heroes3Editor/releases). Unzip it to anywhere on your hard drive
+[Releases section](https://github.com/AlexSnowLeo/Heroes3Editor/releases). Unzip it to anywhere on your hard drive
 then run `Heroes3Editor.exe` (no installation necessary).
 
 Open a savegame file (.CGM for Campaign game save or .GM1 for Single Scenario game save), search for a hero by
@@ -24,12 +24,16 @@ file. Once a hero is found, you can edit the following:
 * War machines (i.e. Ballista, Ammo Cart, First Aid Tent, and Cannon in HotA)
 * Equipped artifacts
 
-Support Horn of the Abyss (HotA) savegames as of Version 1.0.
+**Massive changes from version 2.0 in this fork includes:**
+* Over all support Horn of the Abyss (HotA) savegames and factions, arts, skills and etc. And other versions too includes HD Edition from Steam.
+* Heroes exp level, mana and movement points.
+* Support of the combined arts with blobking slots. Plus primary skills calculate correctly from the equiped arts.
+* All oficial language of the save game supports (english, francian, polish, russian).
+* Spell scrolls are fully supported
 
 ## Known Issues
 
-~Combination Artifacts (e.g. Cloak of the Undead King) and spell scrolls are not supported. The program may crash if
-you try to edit a hero equipped with a combo artifact or a spell scroll.~
+* None - please report any errors you find: https://github.com/AlexSnowLeo/Heroes3Editor/issues
 
 ## About Savegame File Format
 
